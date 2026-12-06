@@ -262,11 +262,11 @@ CLASS:PUBLIC
 UID:318742a2-c8a7-4400-bbec-829cc9cfa532
 DTSTART;TZID=US-Eastern:20250219T100000
 DURATION:PT0M
-SUMMARY:County Employment and Wages
+SUMMARY:縣就業和工資
 LOCATION:Washington\, DC
 TRANSP:TRANSPARENT
 CATEGORIES:IMPORTANT, BLS
-DESCRIPTION:County Employment and Wages 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
+DESCRIPTION:縣就業和工資 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:1
