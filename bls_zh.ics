@@ -1282,11 +1282,11 @@ CLASS:PUBLIC
 UID:8cadfb3b-6c54-42b0-9aab-2310e7cbf2d2
 DTSTART;TZID=US-Eastern:20250821T100000
 DURATION:PT0M
-SUMMARY:Summer Youth Labor Force
+SUMMARY:夏季青年勞動力
 LOCATION:Washington\, DC
 TRANSP:TRANSPARENT
 CATEGORIES:IMPORTANT, BLS
-DESCRIPTION:Summer Youth Labor Force 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
+DESCRIPTION:夏季青年勞動力 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:1
@@ -4113,8 +4113,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
-SUMMARY:FOMC 利率決策會議
-DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年March 16-17\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+SUMMARY:FOMC 利率決策會議 (含SEP/點陣圖)
+DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年March 16-17*\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -4127,8 +4127,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
-SUMMARY:FOMC 利率決策會議
-DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年June 8-9\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+SUMMARY:FOMC 利率決策會議 (含SEP/點陣圖)
+DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年June 8-9*\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -4141,8 +4141,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
-SUMMARY:FOMC 利率決策會議
-DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年September 14-15\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+SUMMARY:FOMC 利率決策會議 (含SEP/點陣圖)
+DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年September 14-15*\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -4155,8 +4155,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
-SUMMARY:FOMC 利率決策會議
-DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年November 16-17\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+SUMMARY:FOMC 利率決策會議 (含SEP/點陣圖)
+DESCRIPTION:美國聯準會（Fed）貨幣政策會議，決議基準利率。\n會議日期：2027年November 16-17*\n詳情與官方聲明：https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 END:VCALENDAR
