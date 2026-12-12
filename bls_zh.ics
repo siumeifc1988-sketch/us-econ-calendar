@@ -154,11 +154,11 @@ CLASS:PUBLIC
 UID:39508e36-f553-47d7-b0ff-4f39f75d677b
 DTSTART;TZID=US-Eastern:20250131T083000
 DURATION:PT0M
-SUMMARY:就業成本指數
+SUMMARY:Employment Cost Index
 LOCATION:Washington\, DC
 TRANSP:TRANSPARENT
 CATEGORIES:IMPORTANT, BLS
-DESCRIPTION:就業成本指數 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
+DESCRIPTION:Employment Cost Index 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:1
@@ -1402,11 +1402,11 @@ CLASS:PUBLIC
 UID:5426b7b8-821e-4232-95ea-103befb6a25a
 DTSTART;TZID=US-Eastern:20250909T100000
 DURATION:PT0M
-SUMMARY:當前就業統計初步基準（州和地區）
+SUMMARY:Current Employment Statistics Preliminary Benchmark (State and Area)
 LOCATION:Washington\, DC
 TRANSP:TRANSPARENT
 CATEGORIES:IMPORTANT, BLS
-DESCRIPTION:當前就業統計初步基準（州和地區） 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
+DESCRIPTION:Current Employment Statistics Preliminary Benchmark (State and Area) 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:1
@@ -3118,11 +3118,11 @@ CLASS:PUBLIC
 UID:1ca037f9-3f91-433c-9ee4-8d677cdac36c
 DTSTART;TZID=US-Eastern:20260827T100000
 DURATION:PT0M
-SUMMARY:工人流離失所
+SUMMARY:Worker Displacement
 LOCATION:Washington\, DC
 TRANSP:TRANSPARENT
 CATEGORIES:IMPORTANT, BLS
-DESCRIPTION:工人流離失所 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
+DESCRIPTION:Worker Displacement 數據發佈。\n官方網址：https://www.bls.gov/schedule/news_release/
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:1
